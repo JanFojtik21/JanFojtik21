@@ -26,7 +26,7 @@ Currently working in AppSec @ Veeam and documenting my OSCP journey.
 ---
 
 ## 📜 Certifications  
-- OSCP *(in progress)*  
+- OSCP 
 - More to come…  
 
 ---
